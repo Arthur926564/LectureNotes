@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="60mm"
+   height="80mm"
+   viewBox="0 0 60 80"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="2026-12-02_2.svg"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <marker
+       style="overflow:visible"
+       id="Triangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1"
+       is_visible="true"
+       lpeversion="1" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-9"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-3" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1-6"
+       is_visible="true"
+       lpeversion="1" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-1"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-8" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1-7"
+       is_visible="true"
+       lpeversion="1" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-9-9"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-3-2" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1-6-0"
+       is_visible="true"
+       lpeversion="1" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-9-9-2"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-3-2-2" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1-6-0-8"
+       is_visible="true"
+       lpeversion="1" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-12"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-9" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1-3"
+       is_visible="true"
+       lpeversion="1" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-9-1"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-3-9" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1-6-4"
+       is_visible="true"
+       lpeversion="1" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-1-7"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-8-8" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1-7-4"
+       is_visible="true"
+       lpeversion="1" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-9-9-5"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-3-2-0" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1-6-0-3"
+       is_visible="true"
+       lpeversion="1" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-9-9-2-6"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-3-2-2-1" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1-6-0-8-0"
+       is_visible="true"
+       lpeversion="1" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-7"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-6" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1-5"
+       is_visible="true"
+       lpeversion="1" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-9-6"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-3-93" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1-6-7"
+       is_visible="true"
+       lpeversion="1" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-1-4"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-8-5" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1-7-2"
+       is_visible="true"
+       lpeversion="1" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-9-9-54"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-3-2-7" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1-6-0-4"
+       is_visible="true"
+       lpeversion="1" />
+    <marker
+       style="overflow:visible"
+       id="Triangle-9-9-2-4"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Triangle arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.5)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path135-3-2-2-3" />
+    </marker>
+    <inkscape:path-effect
+       effect="spiro"
+       id="path-effect1-6-0-8-07"
+       is_visible="true"
+       lpeversion="1" />
+  </defs>
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="1.1011145"
+     inkscape:cx="671.59231"
+     inkscape:cy="241.11935"
+     inkscape:window-width="2536"
+     inkscape:window-height="1376"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1">
+    <inkscape:grid
+       id="grid1"
+       units="mm"
+       originx="0"
+       originy="0"
+       spacingx="0.99999998"
+       spacingy="1"
+       empcolor="#0099e5"
+       empopacity="0.30196078"
+       color="#0099e5"
+       opacity="0.14901961"
+       empspacing="5"
+       enabled="true"
+       visible="true" />
+  </sodipodi:namedview>
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1"
+     inkscape:path-effect="#path-effect1"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(-24.749546,-24.749546)" />
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle-9);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1-6"
+     inkscape:path-effect="#path-effect1-6"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(-14.891301,-24.703939)" />
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle-1);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1-3"
+     inkscape:path-effect="#path-effect1-7"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(-4.6517984,-24.7468)" />
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle-9-9);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1-6-7"
+     inkscape:path-effect="#path-effect1-6-0"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(5.2064476,-24.701193)" />
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle-9-9-2);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1-6-7-7"
+     inkscape:path-effect="#path-effect1-6-0-8"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(15.291787,-24.59661)" />
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle-12);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1-32"
+     inkscape:path-effect="#path-effect1-3"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(-24.681925,-3.4322374)" />
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle-9-1);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1-6-0"
+     inkscape:path-effect="#path-effect1-6-4"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(-14.823679,-3.3866304)" />
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle-1-7);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1-3-6"
+     inkscape:path-effect="#path-effect1-7-4"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(-4.5841774,-3.4294914)" />
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle-9-9-5);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1-6-7-1"
+     inkscape:path-effect="#path-effect1-6-0-3"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(5.2740686,-3.3838844)" />
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle-9-9-2-6);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1-6-7-7-5"
+     inkscape:path-effect="#path-effect1-6-0-8-0"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(15.359408,-3.2793004)" />
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle-7);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1-68"
+     inkscape:path-effect="#path-effect1-5"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(-24.706157,16.488802)" />
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle-9-6);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1-6-8"
+     inkscape:path-effect="#path-effect1-6-7"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(-14.847911,16.534409)" />
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle-1-4);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1-3-4"
+     inkscape:path-effect="#path-effect1-7-2"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(-4.6084094,16.491548)" />
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle-9-9-54);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1-6-7-3"
+     inkscape:path-effect="#path-effect1-6-0-4"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(5.2498366,16.537155)" />
+  <path
+     style="fill:#000000;fill-opacity:0;stroke:#000000;stroke-width:0.634;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:3.5;stroke-opacity:1;marker-end:url(#Triangle-9-9-2-4);paint-order:markers stroke fill"
+     d="M 35.124358,49.696901 34.958668,35.001144"
+     id="path1-6-7-7-1"
+     inkscape:path-effect="#path-effect1-6-0-8-07"
+     inkscape:original-d="M 35.124358,49.696901 C 35.04081,44.826634 34.999739,39.913888 34.958668,35.001144"
+     transform="translate(15.335176,16.641739)" />
+</svg>

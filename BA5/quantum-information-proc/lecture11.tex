@@ -1,0 +1,88 @@
+\chapter{Dynamics of particle at the Quantum level}%
+\label{cha:Dynamics of qubits}
+\section{Introduction}
+'Spin 1/2' is physical realization of qubits which arises as the magnetic moment carried by numerous particles such as electrons, protons, some nuclei, some atoms, etc. As such it can e manipulated by magnetic fields and thus plays an important role in quantum information processing
+
+
+\section{Magnetic Moment: phenology}
+
+Taking for example the needle for a compass, to understand why is it pointing always to the north pole, we need to know how magnetic moment of the compass with respect to the earth behaves and understand why does the magnet orients itself parallel to the magnetic field of the earth. We define the earth magnetic field by $\vec{B}_{earth}$ which is directed from the south pole to the north. The magnet on the other hand is described by a vector $\vec{M}$ called the magnetic moment. The energy function that the system minimizes when it orients itself favorably in the direction of $\vec{B}_{earth}$ is 
+\begin{align*} 
+	E \propto - \vec{M} \cdot  \vec{B} 
+\end{align*}
+An important thing here to separate is the magnetic moment of a macroscopic object and the one of a micro one such as an electron. There are various source of magnetism that eventuallz constiture the magnetic moment $\vec{M}$ describing magnetic dipole with a north pole and a south pole.
+
+When taking a macroscopic object such as the need of the compass, their $\vec{M}$ comes from the intrinsic microscopic magnetics moments. So the big picture is that each magnet is made of a lot of little magnetic moments which together sums up to the object's moment.\\ 
+There magnetic dipoles come from orbital currents loops (in atoms, solids, ...) which generate small magnetic fiels, which add up to eventually contribute to the total magetic moment $\vec{M}$. But also there is another source of magnetism which doesn't come from orbital current loops but is \important{intrinsic} of particles such as electrons, protons, nuclei, etc. These particle themselves are in a sense microscopic magnets with a north and south pole. The total $\vec{M}$ is eventually given by an addition of those microscopic intrinsic contribution. The example the professor gave in the board is slightly less precise that in the notes so let  me outline the notes, taking for example a fernomagnets (e.g. fridge magnets, magnet of needle of compass) At low temperature we can kind of see the magnetic moment of the magnet being built up by all microscopic contribution as 
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.15\textwidth]{figure/2026-12-02_2.pdf}
+\caption{microscopic contributions of magnetic moments}
+\end{figure}
+Then we introduce the Stern-Gerlach experiment which are better explain in Feynman lecture on physics, Volume III in chapter 5.
+
+\subsection{Quantum Theory}
+
+Therefore we are able to find qubits in nature constituded by '\textit{spin 1/2}'. This give that our state lives inside an Hilbert space $\mathcal{H} = \mathbb{C}^2$ with observable that are Hermitian matrices $A$ of which lives inside $\mathbb{C}^{2 \times 2}$ such that $A =  A^{\dagger}$ which each eigenvalues corresponds to a possible apparatus' outcomes with the state conditionned on the apparatus given as the eigenvector (or eigenstate) of the corresponding eigenvalue. Note also special observable which are Pauli matrices with $\vec{M}  =  \frac{\hbar}{2}\left(\sigma_x, \sigma_y, \sigma_z\right)$.
+\begin{parag}{Hamiltonian}
+    The '\textit{energy}' of such a state is described by an Hamiltonian with $H = - \frac{\hbar}{2}\gamma \vec{M}\cdot \vec{B}$ with $\gamma$ being a constant which depends on details of the object itself (electron, proton, ...).
+\end{parag}
+\begin{parag}{Study of dynamics of sates}
+	Given a state $\ket{\psi_0} \in \mathcal{H}$ which is the state at an initial state $t= 0$, we have seen that to find the state at a later time $t$ is given by 
+	\begin{align*} 
+		U_t \ket{\psi_0} = \ket{\psi_t} 
+	\end{align*}
+	with $U_t$ being a unitary matrices ($U^{\dagger}U = U U^{\dagger} = I$). The general way for us to determine $U_t$ is by the Shrödinger equation given as 
+	\begin{align*} 
+		i  \hbar \frac{d}{dt} U_t = HU_t
+	\end{align*}
+	Which if we multiply by $\ket{\psi_0}$
+	\begin{align*} 
+		i \hbar  \frac{d}{dt} \ket{\psi_t} = H \ket{\psi_t}
+	\end{align*}
+
+\end{parag}
+Let us now try to solve the Shrödinger equation for a constant magnetic field. To simplify our work, we can choose a basis such that $\vec{B} $ is only on the $z$ axis, which allows us to write $\vec{B} \left(0, 0, B_z\right)^{T}$. Then let us also write the Hamiltonian
+\begin{align*} 
+	H &= - \underbrace{\gamma \frac{\hbar}{2}   B_0 }_{= \frac{\hbar \omega_0}{2}}\cdot  \sigma_z\\
+	H&=  -\frac{\hbar \omega_0}{2}\sigma_z = \begin{pmatrix} -\frac{\hbar \omega_0}{2} & 0 \\ 0 & \frac{\hbar \omega_0}{2} \end{pmatrix} 
+\end{align*}
+
+The Hamiltonian represents the '\textit{energy}' of the system or how a state evolves over time in the system represented by the latter. The energy level is described by the eigenvalues of the matrix, hence for our qubit state, we can see that we only have two eigenstate of the Hamiltonian: the state $\ket{\downarrow} = \begin{pmatrix} 0 \\ 1 \end{pmatrix} $ with energy level $+ \frac{\hbar \omega_0}{2}$  and $\ket{\uparrow} = \begin{pmatrix} 1 \\ 0 \end{pmatrix} $ with energy level $- \frac{\hbar \omega_0}{2}$. The difference between the two energy level is called the energy gap. Basically, a qubit is a system with only two energy levels compared to many other for other system (such as in quantum Harmonic oscillator with Fock states). 
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.2\textwidth]{figure/2026-12-02_1.pdf}
+\caption{Energy levels of our Hamiltonian on an axis}
+\end{figure}
+\begin{framedremark}
+Note that we present it on an axis here because energy levels in general are represented as so. It may seems strange here as we only have two levels, but imagine now having $n$ or even a countable amount.
+\end{framedremark}
+
+If we now try to solve the Shrödinger equation which is given as 
+\begin{align*} 
+	i \hbar \frac{d}{dt} U_t =  H U_t
+\end{align*}
+With our $H$ being time independent. This differential equation can be solved by taking the exponent of the matrix in front of $U_t$ (and making the constant on the LHF goes into $H$) which gives the solution 
+\begin{align*} 
+	U_T &= \exp\left(-\frac{i t}{\hbar}H\right)  =  \begin{pmatrix} e^{i\frac{\omega_0 t}{2}} & 0 \\ 0 & e^{-\frac{i\omega_0 t}{2}} \end{pmatrix} 
+\end{align*}
+This implies that a state is given as $\ket{\psi_t} = U_t \ket{\psi_0}$ where $\ket{\psi_0} = \cos \frac{\theta}{2}\ket{\uparrow} + e^{i \varphi}\sin \frac{\theta}{2}\ket{\downarrow}$. Which is represented on the Bloch sphere as 
+
+
+\begin{figure}[h!]
+\centering
+\includegraphics[width=0.3\textwidth]{figure/2026-12-02.pdf}
+\caption{Bloch representation of a qubit and its evolution with respected with the above hamiltonian  in green}
+\end{figure}
+
+The analytical result of the evolution of our state is given as
+\begin{align*} 
+	\ket{\psi_t} = \cos  \frac{\theta}{2} e^{\frac{i\omega_0 t}{2}}\ket{\uparrow} + e^{-\frac{i\omega_0 t}{2}}e^{i \varphi} \sin \frac{\theta}{2} \ket{\downarrow}
+\end{align*}
+
+
+
+
+
+
+
